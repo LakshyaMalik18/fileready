@@ -8,6 +8,10 @@ FileReady reads the PDFs, compares them with the conditions on the approval lett
 
 ![FileReady findings screen: 6 items need attention, with a missing February bank statement at the top](docs/images/findings.png)
 
+
+https://github.com/user-attachments/assets/1153ea51-5543-4903-b610-1eeb1ff50869
+
+
 **[Watch the 84-second demo](docs/media/fileready-demo.mp4)** · [Why the AI does not decide](DECISIONS.md) · [Architecture](docs/ARCHITECTURE.md)
 
 > Working prototype. Every borrower, lender and document in this repo is fictional. It is not affiliated with any lender and it does not approve loans.
