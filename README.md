@@ -6,13 +6,9 @@ A lender asks for 12 months of bank statements. The file has 11. If nobody catch
 
 FileReady reads the PDFs, compares them with the conditions on the approval letter, and shows what is missing, expired or inconsistent. A person opens the evidence, makes the decision and records the reason.
 
-![FileReady findings screen: 6 items need attention, with a missing February bank statement at the top](docs/images/findings.png)
-
-
 https://github.com/user-attachments/assets/1153ea51-5543-4903-b610-1eeb1ff50869
 
-
-**[Watch the 84-second demo](docs/media/fileready-demo.mp4)** · [Why the AI does not decide](DECISIONS.md) · [Architecture](docs/ARCHITECTURE.md)
+[Why the AI does not decide](DECISIONS.md) · [Architecture](docs/ARCHITECTURE.md) · [Download the demo video](docs/media/fileready-demo.mp4)
 
 > Working prototype. Every borrower, lender and document in this repo is fictional. It is not affiliated with any lender and it does not approve loans.
 
@@ -31,6 +27,8 @@ I did not do that. If the model is wrong, nobody can see why, and in lending som
 The full reasoning, including what this costs, is in [DECISIONS.md](DECISIONS.md).
 
 ## What it checks
+
+![FileReady findings screen: 6 items need attention, with a missing February bank statement at the top](docs/images/findings.png)
 
 | Check | Example from the demo file |
 |---|---|
